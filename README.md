@@ -12,7 +12,7 @@ This is a platform agnostic C library that implements the [ISO 15765-2](https://
 
 This library doesn't assume anything about the source of the ISO-TP messages or the underlying interface to CAN. It uses dependency injection to give you complete control.
 
-**The current version supports [ISO-15765-2](https://en.wikipedia.org/wiki/ISO_15765-2) single and multiple frame transmition, and works in Full-duplex mode.**
+**The current version supports [ISO-15765-2](https://en.wikipedia.org/wiki/ISO_15765-2) single and multiple frame transmission, and works in Full-duplex mode.**
 
 ## Builds
 
@@ -216,7 +216,7 @@ You can use isotp-c in the following way:
                 isotp_on_can_message(&g_link, data, len);
             }
             
-            /* Poll link to handle multiple frame transmition */
+            /* Poll link to handle multiple frame transmission */
             isotp_poll(&g_link);
             
             /* You can receive message with isotp_receive.
@@ -250,7 +250,7 @@ You can use isotp-c in the following way:
     }
 ```
     
-You can call isotp_poll as frequently as you want, as it internally uses isotp_user_get_ms to measure timeout occurences.
+You can call isotp_poll as frequently as you want, as it internally uses isotp_user_get_ms to measure timeout occurrences.
 If you need handle functional addressing, you must use two separate links, one for each.
 
 ```C
@@ -290,7 +290,7 @@ If you need handle functional addressing, you must use two separate links, one f
                 }
             } 
             
-            /* Poll link to handle multiple frame transmition */
+            /* Poll link to handle multiple frame transmission */
             isotp_poll(&g_phylink);
             isotp_poll(&g_funclink);
             
@@ -314,7 +314,7 @@ If you need handle functional addressing, you must use two separate links, one f
             if (ISOTP_RET_OK == ret) {
                 /* Send ok */
             } else {
-                /* An error occured */
+                /* An error occurred */
             }
         }
 

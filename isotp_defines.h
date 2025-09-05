@@ -71,7 +71,7 @@ typedef enum {
     ISOTP_RECEIVE_STATUS_FULL,
 } IsoTpReceiveStatusTypes;
 
-/* can fram defination */
+/* can fram definition */
 #if defined(ISOTP_BYTE_ORDER_LITTLE_ENDIAN)
 typedef struct {
     uint8_t reserve_1 : 4;

@@ -233,7 +233,7 @@ static int isotp_receive_first_frame(IsoTpLink* link, IsoTpCanMessage* message, 
         payload_length = LE32TOH(message->as.first_frame_long.FF_DL);
     }
 
-    /* should not use multiple frame transmition */
+    /* should not use multiple frame transmission */
     if (payload_length <= 7) {
         isotp_user_debug("Should not use multiple frame transmission.");
         return ISOTP_RET_LENGTH;
